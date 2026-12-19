@@ -1,0 +1,20 @@
+{
+  "name": "colabfold_kernels",
+  "package": "colabfold-kernels",
+  "version": "1.0.0",
+  "title": "مكتبة colabfold_kernels للغة APL",
+  "description": "مكتبة colabfold_kernels للغة APL. كلمات عربية للغة APL تلف حزمة colabfold_kernels.",
+  "entry": "colabfold_kernels_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "colabfold-kernels"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "colabfold_kernels"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-colabfold_kernels"
+}
